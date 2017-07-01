@@ -1,5 +1,3 @@
-<h1>Version history</h1>
-
 <h2> Version 0.3.9 update.</h2>  
 - Menu system properly reflect if logged in or out. <br>
 - Bug discovered: Double Login 
