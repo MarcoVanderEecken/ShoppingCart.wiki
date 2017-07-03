@@ -1,3 +1,10 @@
+<h2>Version 0.4 update.</h2>
+- adding product table with dummy values<br>
+- adding shop page<br>
+- adding option to add product<br>
+- Bug still at large: Double Login 
+<a href="https://github.com/MarcoVanderEecken/ShoppingCart/issues/1">#1</a><br>
+
 <h2> Version 0.3.9 update.</h2>  
 - Menu system properly reflect if logged in or out. <br>
 - Bug discovered: Double Login 
