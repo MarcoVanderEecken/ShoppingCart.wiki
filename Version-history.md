@@ -1,3 +1,7 @@
+<h2>Version 0.4.1 update.</h2>
+- shop page now dynamically lists all items<br>
+- Bug still at large: Double Login #1<br>
+
 <h2>Version 0.4 update.</h2>
 - adding product table with dummy values<br>
 - adding shop page<br>
