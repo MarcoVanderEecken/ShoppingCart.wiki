@@ -1,23 +1,26 @@
-<h2>Version 0.4.1 update.</h2>
+<h2>Version 0.4.1.1 update</h2>
+- Double login bug fixed <br>
+
+<h2>Version 0.4.1 update</h2>
 - shop page now dynamically lists all items<br>
 - Bug still at large: Double Login #1<br>
 
-<h2>Version 0.4 update.</h2>
+<h2>Version 0.4 update</h2>
 - adding product table with dummy values<br>
 - adding shop page<br>
 - adding option to add product<br>
 - Bug still at large: Double Login 
 <a href="https://github.com/MarcoVanderEecken/ShoppingCart/issues/1">#1</a><br>
 
-<h2> Version 0.3.9 update.</h2>  
+<h2> Version 0.3.9 update</h2>  
 - Menu system properly reflect if logged in or out. <br>
 - Bug discovered: Double Login 
 <a href="https://github.com/MarcoVanderEecken/ShoppingCart/issues/1">#1</a><br>
 
-<h2>Version 0.3.8 update.</h2>
+<h2>Version 0.3.8 update</h2>
 - Grid system for login, table for user registration.<br>
 
-<h2>Version 0.3.7 update.</h2>
+<h2>Version 0.3.7 update</h2>
 - changed nav style to top-bar <br>
 - added js to change active page in nav <br>
 - encapsulated all main divs inside jumbotrox class div <br>
