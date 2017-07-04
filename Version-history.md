@@ -1,3 +1,8 @@
+<h2>Version 0.4.5 update.</h2>
+- product image support.<br>
+- fixed bug of 0 value item. Will alert error.<br>
+- NOTE TO ADD CHECK FOR INVALID PRODUCT ID<br>
+
 <h2>Version 0.4.1.1 update</h2>
 - Double login bug fixed <br>
 
