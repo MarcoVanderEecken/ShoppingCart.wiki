@@ -1,6 +1,18 @@
-<h2>Version 0.4.5 update.</h2>
+<h2>Version 0.4.5 update</h2>
+- fixed a bug for when a product was sold for R0. Will alert user.
+
+<h2>Version 0.4.4 update</h2>
 - product image support.<br>
 - fixed bug of 0 value item. Will alert error.<br>
+- NOTE TO ADD CHECK FOR INVALID PRODUCT ID<br>
+
+<h2>Version 0.4.3 update</h2>
+- Currently adding image support to upload<br>
+- NOTE TO ADD CHECK FOR INVALID PRODUCT ID<br>
+
+<h2>Version 0.4.2 update</h2>
+- Product Item page, dynamically adjust according to ID<br>
+- Product Shop now links to Product Item page<br>
 - NOTE TO ADD CHECK FOR INVALID PRODUCT ID<br>
 
 <h2>Version 0.4.1.1 update</h2>
