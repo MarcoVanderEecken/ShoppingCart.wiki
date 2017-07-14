@@ -1,7 +1,7 @@
 <h2>Version 0.5 update.</h2>
-- Added LoginLevel table
-- Now there are 3 user levels, normal, moderator and admin
-- Only moderator and admin can add products
+- Added LoginLevel table <br>
+- Now there are 3 user levels, normal, moderator and admin <br>
+- Only moderator and admin can add products <br>
 
 
 <h2>Version 0.4.5 update</h2>
