@@ -1,3 +1,5 @@
+### **This project has been changed into a sports day website instead. Going forward there will no longer be a version history. Please use Git's commit messages to keep track of version history.**
+
 <h2>Version 0.5 update.</h2>
 - Added LoginLevel table <br>
 - Now there are 3 user levels, normal, moderator and admin <br>
